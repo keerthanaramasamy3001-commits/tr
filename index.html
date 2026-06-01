@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Travel Bucket List<br></title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: 'Times New Roman', Times, serif, sans-serif;
+    background:#f4f4f4;
+    padding:30px;
+}
+
+h1{
+    text-align:center;
+    margin-bottom:30px;
+    color:#333;
+    background-color:rgb(241, 34, 179);
+}
+h2{
+    margin-left:10px ;
+}
+.p{
+    text-align: center;
+    margin-bottom:45x;
+}
+
+.container{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+}
+
+.card{
+    width:300px;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 4px 10px rgba(0,0,0,0.2);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+
+.content{
+    padding:15px;
+    color:white;
+}
+
+/* Different Color Themes */
+.Thiruppurambiyam{ background:#ccc5c8; }
+.kanyakumari{ background:#f5ec72; }
+.Ooty{ background:#70f775; }
+.Madurai{ background:#ddb374; }
+.kerala{ background:#cf7ddd; }
+
+.flag{
+    font-size:28px;
+}
+
+p{
+    margin-left:10px;
+    margin-left: 10px;
+    line-height:1.6;
+}
+</style>
+</head>
+<body>
+
+<h1>🌍 My Travel Bucket List</h1>
+<p class="subtitle">Exploring My Dream Destinations</p>
+
+<div class="container">
+
+    <!-- Thiruppurambiyam-->
+    <div class="card">
+        <img src="image/Thiruppurambiyam.jpg" alt="Thiruppurambiyam">
+        <div class="Thiruppurambiyam">
+            <h2>Thiruppurambiyam</h2>
+            <p>Experience the rich heritage and peaceful village life of Thiruppurambiyam. Explore its historic temples, beautiful landscapes, and traditional Tamil culture that reflect the charm of rural South India.</p>
+        </div>
+    </div>
+
+    <!-- kanyakumari -->
+    <div class="card">
+        <img src="image/kanyakumari.jpg" alt="c">
+        <div class="kanyakumari">
+            <h2>Kanyakumari</h2>
+            <p>Experience the breathtaking beauty of Kanyakumari, where the Arabian Sea, Bay of Bengal, and Indian Ocean meet. Enjoy stunning sunrises, historic landmarks, and the rich cultural heritage of India's southernmost tip. 🌊✨</p>
+        </div>
+    </div>
+
+    <!-- Ooty -->
+    <div class="card">
+        <img src="image/Places-to-visit-in-Ooty.webp" alt="Ooty">
+        <div class="Ooty">
+            <h2>Ooty</h2>
+            <p>Escape to the refreshing hills of Ooty, famous for its lush tea gardens, misty mountains, and pleasant climate. Explore scenic lakes, beautiful botanical gardens, and breathtaking viewpoints in the heart of the Nilgiris. 🌿🏞️</p>
+        </div>
+    </div>
+    <!-- Madurai-->
+    <div class="card">
+        <img src="image/madurai-meenakshi-temple.jpg" alt="Madurai">
+        <div class="Madurai">
+            <h2>Madurai</h2>
+            <p>Experience the timeless charm of Madurai, one of the oldest cities in India. Explore its magnificent temples, vibrant markets, rich cultural traditions, and centuries-old history that make it the cultural capital of Tamil Nadu. 🏛️✨.</p>
+        </div>
+    </div>
+
+    <!-- Kerala -->
+    <div class="card">
+        <img src="image/kerala.jpg" alt="kerala">
+        <div class="kerala">
+            <h2>Kerala</h2>
+            <p>Experience the enchanting beauty of Kerala, known for its tranquil backwaters, lush green landscapes, and pristine beaches. Discover vibrant culture, scenic hill stations, and unforgettable natural wonders often called "God's Own Country." 🌴🌊</p>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
